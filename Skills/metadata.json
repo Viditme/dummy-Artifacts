@@ -1,0 +1,9 @@
+{
+  "artifactId": "calculator-skill",
+  "name": "Calculator Skill",
+  "type": "skill",
+  "version": "1.0.0",
+  "author": "Vidit",
+  "license": "MIT",
+  "description": "Performs simple arithmetic operations"
+}
